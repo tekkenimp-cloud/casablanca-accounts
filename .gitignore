@@ -1,0 +1,33 @@
+# Dependencies & build
+node_modules
+dist
+dist-ssr
+*.local
+*.tsbuildinfo
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# Android signing keystore & credentials (NEVER commit to GitHub!)
+*.keystore
+*.jks
+android/keystore.properties
+keystore.properties
+
+# Android build artifacts
+android/.gradle
+android/build
+android/app/build
+android/local.properties
+*.apk
+*.aab
+
+# Editor & OS files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+Thumbs.db
+*.log

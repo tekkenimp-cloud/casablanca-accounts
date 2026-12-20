@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">كازا بلانكا</string>
+    <string name="title_activity_main">كازا بلانكا</string>
+    <string name="package_name">com.casablanca.accounts</string>
+    <string name="custom_url_scheme">com.casablanca.accounts</string>
+</resources>
